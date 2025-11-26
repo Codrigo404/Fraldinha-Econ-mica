@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Fraldinha Econômica</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+  <header>
+    <img src="./img/logo.png.png" alt="Logo Fraldinha Econômica" class="logo">
+    <h1>💰 Fraldinha Econômica</h1>
+    <p class="slogan">Educação financeira vem da fralda!</p>
+  </header>
+
+  <!-- MENU INICIAL -->
+  <div id="menu">
+    <h2>🎮 Bem-vindo ao Fraldinha Econômica</h2>
+    <p>Aprenda brincando sobre dinheiro e responsabilidade!</p>
+    <button id="btnStart">Começar</button>
+  </div>
+
+  <!-- TELA DO JOGO -->
+  <div id="jogo" class="escondido">
+    <h2>👶 Fraldinha Econômica</h2>
+    <p>Saldo: R$ <span id="saldo">0.00</span></p>
+
+    <div id="historia">
+      <p id="texto"></p>
+      <div id="opcoes"></div>
+    </div>
+  </div>
+
+  <!-- 🎵 MÚSICA DE FUNDO -->
+  <audio id="musicaFundo" src="musica/musica1.mp3" loop></audio>
+
+  <!-- SCRIPTS -->
+  <script src="index.js"></script>
+
+  <footer>© 2025 Fraldinha Corp.</footer>
+</body>
+</html>

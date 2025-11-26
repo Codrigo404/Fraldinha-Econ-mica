@@ -1,0 +1,110 @@
+/* --------------------- */
+/* ESTILO GERAL          */
+/* --------------------- */
+body {
+  font-family: "Comic Sans MS", sans-serif;
+  text-align: center;
+  background: linear-gradient(180deg, #f0f9ff, #dff0ff);
+  color: #333;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* --------------------- */
+/* CABEÇALHO             */
+/* --------------------- */
+header {
+  padding: 20px;
+  background-color: #ffffffcc;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.logo {
+  width: 90px;
+  margin-top: 10px;
+  transition: transform 0.3s ease;
+}
+.logo:hover {
+  transform: rotate(-5deg) scale(1.1);
+}
+
+.slogan {
+  color: #0077cc;
+  font-weight: bold;
+  margin-top: 5px;
+}
+
+/* --------------------- */
+/* BOTÕES                */
+/* --------------------- */
+button {
+  background: #ff9800;
+  border: none;
+  border-radius: 12px;
+  color: white;
+  padding: 12px 24px;
+  font-size: 16px;
+  margin: 10px;
+  cursor: pointer;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.15);
+  transition: all 0.2s ease;
+}
+
+button:hover {
+  transform: scale(1.05);
+  background: #ffa726;
+}
+
+/* --------------------- */
+/* ÁREA DO MENU E JOGO   */
+/* --------------------- */
+#menu, #jogo {
+  margin-top: 30px;
+  padding: 20px;
+  animation: fadeIn 0.6s ease;
+}
+
+/* Esconde o que não está ativo */
+.escondido {
+  display: none;
+}
+
+/* Caixa da história */
+#historia {
+  background: #ffffffb8;
+  border-radius: 15px;
+  padding: 20px;
+  margin: 20px auto;
+  width: 80%;
+  max-width: 500px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Texto principal */
+#texto {
+  font-size: 18px;
+  line-height: 1.5;
+}
+
+/* --------------------- */
+/* RODAPÉ                */
+/* --------------------- */
+footer {
+  background: #ffffffaa;
+  padding: 10px;
+  font-size: 14px;
+  color: #555;
+  margin-top: auto;
+}
+
+/* --------------------- */
+/* ANIMAÇÕES             */
+/* --------------------- */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
